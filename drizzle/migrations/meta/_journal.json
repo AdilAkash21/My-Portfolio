@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795867128311,
+      "tag": "0000_validate_contact_submissions_and_remove_public_avatar_reads",
+      "breakpoints": true
+    }
+  ]
+}
